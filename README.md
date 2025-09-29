@@ -1,5 +1,5 @@
-# Flood-pred: Predicting Flood Risk in India using Machine Learning
-Machine Learning based flood predictor that predicts the flood risk in India using rainfall, weather and hydrology data. This project explores real-world climate data, builds a predictive Machine Learning model and visualizes the flood-prone zones that aims to predict the likelihood of flooding in different parts of India based on climate and environmental data. Project built fro scratch and involves data analysis, modeling and climate-tech.
+# Flood-pred: ML-based Flood risk Predicting model
+Machine Learning based flood predictor that predicts the flood risk in India using rainfall, weather, and hydrology data. This project explores real-world climate data, builds a predictive Machine Learning model, and visualizes the flood-prone zones that aim to predict the likelihood of flooding in different parts of India based on climate and environmental data. Project built from scratch and involves data analysis, modeling, and climate-tech.
 
 ---
 
@@ -27,8 +27,8 @@ This project is under active development. All steps, from data cleaning to model
 ---
 
 ## Author
-This project is developed by Varshith,AI/ML learner.  
-Feel free to connect on [LinkedIn](https://www.linkedin.com/) or reach out via GitHub.
+This project was developed by Varshith, an AI/ML learner.  
+Please feel free to connect on [LinkedIn](https://www.linkedin.com/) or reach out to me through GitHub.
 
 ---
 
