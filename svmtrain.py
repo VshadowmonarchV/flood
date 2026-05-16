@@ -25,7 +25,7 @@ target_name='floods'
 X=df[feature_names]
 y=df[target_name]
 
-X_train, _, y_train, _=train_test_split(X, y,test_size=0.2,random_state=42)
+X_train, _,y_train, _=train_test_split(X, y,test_size=0.2,random_state=42)
 
 #FIT
 scaler=StandardScaler().fit(X_train)
@@ -35,8 +35,8 @@ X_train_scaled=scaler.transform(X_train)
 svm_model=SVC(kernel='linear',random_state=42)
 svm_model.fit(X_train_scaled,y_train)
 
-joblib.dump(svm_model, 'svm_model.joblib')
-joblib.dump(scaler, 'scaler.joblib')
+joblib.dump(svm_model,'svm_model.joblib')
+joblib.dump(scaler,'scaler.joblib')
 
 #print("Model and scaler have been trained and saved successfully!")
 print("Files created: svm_model.joblib, scaler.joblib")
