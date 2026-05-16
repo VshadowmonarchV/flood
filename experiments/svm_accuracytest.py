@@ -10,7 +10,7 @@ print("Starting model training...")
 
 # 1. Load and Clean Data
 try:
-    df = pd.read_csv('flood.csv')
+    df = pd.read_csv('../data/flood.csv')
 except FileNotFoundError:
     print("\nError: 'flood.csv' not found.")
     exit()
@@ -50,8 +50,8 @@ accuracy = accuracy_score(y_test, y_pred)
 print(f"\nModel accuracy on test data: {accuracy:.2%}")
 
 # 6. Save the Model, Scaler, and Accuracy
-joblib.dump(svm_model, 'svm_model.joblib')
-joblib.dump(scaler, 'scaler.joblib')
-joblib.dump(accuracy, 'model_accuracy.joblib') # Save the accuracy score
+joblib.dump(svm_model, '../models/svm_model.joblib')
+joblib.dump(scaler, '../models/scaler.joblib')
+joblib.dump(accuracy, '../models/model_accuracy.joblib') # Save the accuracy score
 
 print(" Model, scaler, and accuracy score have been saved successfully!")
