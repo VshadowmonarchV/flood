@@ -7,8 +7,8 @@ warnings.filterwarnings("ignore",category=UserWarning,module='sklearn')
 
 try:
     #Load pre-trained model and scaler
-    svm_model=joblib.load('svm_model.joblib')
-    scaler=joblib.load('scaler.joblib')
+    svm_model=joblib.load('../models/svm_model.joblib')
+    scaler=joblib.load('../models/scaler.joblib')
 except FileNotFoundError:
     print("\nError: Model files not found.")
     print("Please run the 'train_model.py' script first to create them.")
@@ -33,7 +33,7 @@ def predict_flood():
             columns=feature_names)
         new_data_scaled=scaler.transform(new_data)
         prediction=svm_model.predict(new_data_scaled)
-        result="Flood is likely to occur."if prediction[0]==1 else "Flood is not likely to occur."
+        result="\n\t1-Flood is likely to occur."if prediction[0]==1 else "\n\t0-Flood is not likely to occur."
         print(result,"\n")
 
     except ValueError:

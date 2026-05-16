@@ -9,7 +9,7 @@ import warnings
 warnings.filterwarnings("ignore", category=UserWarning, module='sklearn')
 
 try:
-    df = pd.read_csv('flood.csv')
+    df = pd.read_csv('../data/flood.csv')
 except FileNotFoundError:
     print("\nError: 'flood.csv' not found. Please ensure the file is in the same directory as the script.")
     exit()
@@ -90,4 +90,3 @@ def predict_flood_from_user_input():
 # Run the prediction function
 if __name__ == "__main__":
     predict_flood_from_user_input()
-    
