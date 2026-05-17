@@ -7,8 +7,8 @@ warnings.filterwarnings("ignore",category=UserWarning,module='sklearn')
 
 try:
     #Load pre-trained model and scaler
-    svm_model=joblib.load('../models/svm_model.joblib')
-    scaler=joblib.load('../models/scaler.joblib')
+    svm_model=joblib.load('../../models/svm_model.joblib')
+    scaler=joblib.load('../../models/svm_scaler.joblib')
 except FileNotFoundError:
     print("\nError: Model files not found.")
     print("Please run the 'train_model.py' script first to create them.")
