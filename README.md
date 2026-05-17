@@ -94,8 +94,6 @@ FLOOD-PRED/
 
 ---
 
-# Generated Visual Outputs
-
 ## SVM Results
 
 <p align="center">
