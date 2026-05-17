@@ -3,3 +3,6 @@ flood.csv
 
 # Ignore the directory for EDA plots
 eda_plots/
+
+#ignore the directory for experiments
+archieve/
