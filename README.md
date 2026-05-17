@@ -133,7 +133,7 @@ FLOOD-PRED/
 ## Dataset Class Distribution
 
 <p align="center">
-  <img src="outputs/xgboost/class_distribution_report.png" width="70%">
+  <img src="outputs/class_distribution_report.png" width="50%">
 </p>
 
 ---
