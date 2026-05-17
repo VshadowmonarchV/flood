@@ -1,8 +1,5 @@
 # Ignore the large dataset
 flood.csv
 
-# Ignore generated plot images
-*.png
-
 # Ignore the directory for EDA plots
 eda_plots/
