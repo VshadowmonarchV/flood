@@ -1,5 +1,4 @@
-# Ignore the large dataset
-flood.csv
+
 
 # Ignore the directory for EDA plots
 eda_plots/
