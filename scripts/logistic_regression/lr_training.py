@@ -82,10 +82,8 @@ print(cm)
 print("\nClassification Report:")
 print(classification_report(y_test, y_pred))
 
-# -----------------------------
-# Confusion Matrix Plot
-# -----------------------------
 
+# Confusion Matrix Plot
 plt.figure(figsize=(6,5))
 
 sns.heatmap(
@@ -104,27 +102,6 @@ plt.title("Logistic Regression Confusion Matrix")
 plt.savefig('../../outputs/logistic_regression/confusion_matrix.png')
 
 plt.show()
-
-# # -----------------------------
-# # Class Distribution Plot
-# # -----------------------------
-
-# plt.figure(figsize=(6,5))
-
-# sns.countplot(
-#     x='flood_occurred',
-#     data=df
-# )
-
-# plt.title("Class Distribution")
-
-# plt.savefig('../../outputs/logistic_regression/class_distribution.png')
-
-# plt.show()
-
-# -----------------------------
-# Feature Importance
-# -----------------------------
 
 importance = lr_model.coef_[0]
 
@@ -171,3 +148,21 @@ print("\nModel and scaler saved successfully!")
 print(
     "Files created: logistic_regression_model.joblib, logistic_regression_scaler.joblib"
 )
+
+
+
+# # Class Distribution Plot
+
+# plt.figure(figsize=(6,5))
+
+# sns.countplot(
+#     x='flood_occurred',
+#     data=df
+# )
+
+# plt.title("Class Distribution")
+
+# plt.savefig('../../outputs/logistic_regression/class_distribution.png')
+
+# plt.show()
+
