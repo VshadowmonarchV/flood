@@ -155,7 +155,8 @@ outputs/
 
 ---
 
-# Model Performance Comparison
+ <!--
+  # Model Performance Comparison
 
 | Model | Accuracy |
 |---|---|
@@ -165,7 +166,7 @@ outputs/
 | Logistic Regression | 51.75% |
 
 ---
-
+-->
 # Observations
 
 - All models achieved accuracies in the range of 51–53%.
