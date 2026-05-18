@@ -71,6 +71,8 @@ accuracy = accuracy_score(y_test, y_pred)
 print(f"\nXGBoost Accuracy: {accuracy * 100:.2f}%")
 
 print("\nConfusion Matrix:")
+
+
 #print(confusion_matrix(y_test, y_pred))
 cm = confusion_matrix(y_test, y_pred)
 
@@ -95,6 +97,8 @@ plt.title("XGBoost Feature Importance")
 plt.savefig('../../outputs/xgboost/feature_imp.png')
 plt.show()
 
+
+#SAVES OF MODEL AND SCALER
 joblib.dump(xgb_model, '../../models/xgboost_model.joblib')
 joblib.dump(scaler, '../../models/xgboost_scaler.joblib')
 

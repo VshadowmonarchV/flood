@@ -38,7 +38,7 @@ X_train,X_test,y_train,y_test=train_test_split(X, y,test_size=0.2,random_state=4
 # --- FOR DATA CORRELATION ANALYSIS ---
 # print(df['floods'].value_counts())
 # print(df.corr(numeric_only=True)['floods'].sort_values(ascending=False))
-# ---------------------------------------------------------------------------------------
+
 
 #FIT
 scaler=StandardScaler()
@@ -56,6 +56,8 @@ accuracy = accuracy_score(y_test, y_pred)
 
 print(f"\nModel Accuracy: {accuracy * 100:.2f}%")
 
+
+#confuion matrix
 print("\nConfusion Matrix:")
 #print(confusion_matrix(y_test, y_pred))
 
@@ -104,7 +106,7 @@ plt.xticks(rotation=45)
 plt.show()
 
 
-
+#SAVES OF MODEL AND SCALER
 joblib.dump(svm_model,'../../models/svm_model.joblib')
 joblib.dump(scaler,'../../models/svm_scaler.joblib')
 

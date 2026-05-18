@@ -137,8 +137,6 @@ feature_importance = feature_importance.sort_values(
 #print("\nFeature Importance:")
 #print(feature_importance)
 
-
-# Feature Importance Plot
 plt.figure(figsize=(8,5))
 
 sns.barplot(
@@ -154,7 +152,7 @@ plt.savefig('../../outputs/random_forest/feature_imp.png')
 plt.show()
 
 
-# Save Model
+#SAVES OF MODEL AND SCALER
 joblib.dump(
     rf_model,
     '../../models/random_forest_model.joblib'
